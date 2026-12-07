@@ -26,4 +26,10 @@ A13: so the browser opens the list with GET and a refresh does not submit the fo
 
 A14: As a salted hash (Option C)
 
-A15: ṇ
+A15: Signature (Option C)
+
+A16: 403 (Option C)
+
+A17: It is Base64 encoded, anyone with teh token can read it (Option B)
+
+A18:
