@@ -1,0 +1,13 @@
+A1: Read a cloumn by name, e.g. row["name"] (Option B)
+
+A2: 6 (Option C)
+
+A3: GROUP BY city (Option B)
+
+A4: 6 (Option D)
+
+A5: ("Pali",) (Option B)
+
+A6: 8000 (Option C)
+
+A7:
