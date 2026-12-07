@@ -10,4 +10,12 @@ A5: ("Pali",) (Option B)
 
 A6: 8000 (Option C)
 
-A7:
+A7: 422 (Option D)
+
+A8: @app.put (Option C)
+
+A9: 422 (Option D)
+
+A10: /students?city=Pali (Option B)
+
+A11: 
