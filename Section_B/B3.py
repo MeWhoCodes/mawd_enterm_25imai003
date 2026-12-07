@@ -1,5 +1,6 @@
 import sqlite3
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from typing import Optional
 
 ## ------------------ Table creation-----------------------------
@@ -48,6 +49,12 @@ def create_table():
 
 
 app = FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["GET"],
+    allow_headers=["*"],
+)
 create_table()
 
 
