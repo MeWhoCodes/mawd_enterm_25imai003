@@ -32,4 +32,8 @@ A16: 403 (Option C)
 
 A17: It is Base64 encoded, anyone with teh token can read it (Option B)
 
-A18:
+A18: Reads the token from Authorizatoin: Bearer ... header (Option B)
+
+A19: False (Option B)
+
+A20: CORSMiddleware (Option B)
