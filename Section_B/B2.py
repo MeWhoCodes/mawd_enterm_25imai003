@@ -63,3 +63,19 @@ Name: Rahul | City: Jodhpur
 Name: Karan | City: Jaipur
 Name: Meera | City: Udaipur
 """
+
+
+
+## ii)
+"""
+String-building lets the input be parsed as part of the SQL instead of just as a name.
+That can change the WHERE condition and return rows that don’t match the intended name.
+SQLite compares '1' with ' 1 ' (due to spaces), so the OR condition is false.
+Problem with this method: quote placement can alter the condition.
+
+Using a bound parameter so the input stays data is much safer and better
+For the substring search, the existing ? query keeps the input separate from SQL.
+
+
+
+"""
