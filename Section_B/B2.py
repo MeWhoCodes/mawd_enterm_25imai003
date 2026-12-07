@@ -51,6 +51,15 @@ def search_students(conn, text):
         (text,),
     ).fetchall()
 
+conn = connect()
+rows = search_students(conn,"ra")
+for row in rows:
+    print("Name:",row["name"], "| City:", row["city"])
 
-
-    
+##----------------------------------------------------------------
+## Output:
+"""
+Name: Rahul | City: Jodhpur
+Name: Karan | City: Jaipur
+Name: Meera | City: Udaipur
+"""
